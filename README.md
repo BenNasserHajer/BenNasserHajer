@@ -20,7 +20,7 @@
 - 💬 Ask me about **LLM & RAG, deep learning, full-stack, DevOps**
 - 📫 Reach me at **hajer.bennacer@etudiant-fst.utm.tn**
 - 🌐 Portfolio: [portfolio-hajer-iben-nasr-h15r.vercel.app](https://portfolio-hajer-iben-nasr-h15r.vercel.app/)
-- 
+---
 # 📜 Certifications
 
 <p align="center">
@@ -35,11 +35,21 @@
 
 # ⚙️ Languages & Tools
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,java,js,ts,c,cpp,fastapi,spring,react,angular,nextjs,nodejs,nestjs,flutter" /><br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,elasticsearch,docker,kubernetes,terraform,ansible,jenkins,gitlab,git,github,aws,azure,prometheus,grafana,linux,powerbi" />
-</p>
+<div align="center">
 
+| Domain | Technologies |
+|:--|:--|
+| **🧠 AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" /> |
+| **🤖 Generative AI** | `LangChain` · `LangGraph` · `RAG` · `MCP` · `n8n` · `Qdrant` · `Mistral 7B` |
+| **💻 Languages** | <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp" /> |
+| **⚙️ Backend & APIs** | <img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,nestjs" /> |
+| **🎨 Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,angular,nextjs,flutter" /> |
+| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,elasticsearch" /> |
+| **🚀 Containers & CI/CD** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins,gitlab" /> |
+| **☁️ Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,azure,linux,git,github" /> |
+| **📊 Monitoring & BI** | <img src="https://skillicons.dev/icons?i=prometheus,grafana,powerbi" /> |
+
+</div>
 ---
 
 # 🌐 Connect with Me
@@ -63,6 +73,7 @@
 <p align="center">
 <i>Open to internship opportunities. Let's connect!</i>
 </p>
+
 ---
 
 # 📊 GitHub Stats
