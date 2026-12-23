@@ -20,33 +20,16 @@
 - 💬 Ask me about **LLM & RAG, deep learning, full-stack, DevOps**
 - 📫 Reach me at **hajer.bennacer@etudiant-fst.utm.tn**
 - 🌐 Portfolio: [portfolio-hajer-iben-nasr-h15r.vercel.app](https://portfolio-hajer-iben-nasr-h15r.vercel.app/)
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Tunisian Speech Processing (Whisper on TEDxTN)**](https://github.com/BenNasserHajer/tunisian-asr-whisper-tedxtn) | ASR (zero-shot vs fine-tuned), speech-to-text translation (direct vs ASR + NLLB pipeline), rule-based text normalization, regional variant identification | PyTorch, Transformers, Whisper, NLLB, scikit-learn |
-| **Immobil'IA** (Talan SummerCamp, 🥇 First Place) | Agentic real-estate platform with task-specific AI agents and RAG pipelines | Next.js, FastAPI, Qdrant, Elasticsearch, Mistral 7B |
-| **Video Anomaly Detection** | Unsupervised convolutional autoencoder on UCSDped2, tuned with Optuna and compared to PCA and Isolation Forest | PyTorch, Optuna |
-| **StationSki** | Ski resort management app with CI/CD, Terraform and Kubernetes on AWS, monitored with Prometheus and Grafana | Spring Boot, Angular, Jenkins, Docker, AWS |
-| **Purchasing Cycle ERP** | Purchase request, approval, order and receipt solution | Power Apps, Power Automate, Dataverse |
-
----
-
-# 🏆 Hackathons
-
-- 🥇 **Talan SummerCamp**: First Place
-- 🏅 **Lunar Hack 2.0**: Top 5 finalist
-- 🏅 **GODS 5.0 Hackathon**: Top 20 out of 350 teams (NLP pipeline on ESG texts)
-- ☁️ **Amazon Nova AI Hackathon 2026**: conversational language-learning agent
-
----
-
+- 
 # 📜 Certifications
 
-AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900) · Cisco CCNA v7 · NVIDIA Fundamentals of Deep Learning
+<p align="center">
+<img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft-Azure_Fundamentals_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Cisco-CCNA_v7-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/NVIDIA-Fundamentals_of_Deep_Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+<img src="https://img.shields.io/badge/DataCamp-Python_%26_Pandas-03EF62?style=for-the-badge&logo=datacamp&logoColor=black" />
+</p>
 
 ---
 
@@ -62,11 +45,24 @@ AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900) · Cis
 # 🌐 Connect with Me
 
 <p align="center">
-<a href="https://linkedin.com/in/hajer-iben-nasr-13320529a"><img src="https://skillicons.dev/icons?i=linkedin" height="50"></a>
-<a href="https://github.com/BenNasserHajer"><img src="https://skillicons.dev/icons?i=github" height="50"></a>
-<a href="https://portfolio-hajer-iben-nasr-h15r.vercel.app/">🌍 Portfolio</a>
+<a href="https://linkedin.com/in/hajer-iben-nasr-13320529a">
+<img src="https://img.shields.io/badge/LinkedIn-Hajer_Iben_Nasr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/BenNasserHajer">
+<img src="https://img.shields.io/badge/GitHub-BenNasserHajer-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<br>
+<a href="https://portfolio-hajer-iben-nasr-h15r.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_my_website-1F4E79?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:hajer.bennacer@etudiant-fst.utm.tn">
+<img src="https://img.shields.io/badge/Email-Contact_me-D9731A?style=for-the-badge" />
+</a>
 </p>
 
+<p align="center">
+<i>Open to internship opportunities. Let's connect!</i>
+</p>
 ---
 
 # 📊 GitHub Stats
@@ -89,5 +85,5 @@ AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900) · Cis
 # 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/BenNasserHajer/BenNasserHajer/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/BenNasserHajer/HajerIbenNasr/refs/heads/output/github-contribution-grid-snake-dark.svg">
 </p>
